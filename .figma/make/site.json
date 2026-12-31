@@ -1,0 +1,11 @@
+{
+  "title": "JORDA_PIZZA.Site",
+  "description": "Explore JORDA PIZZA’s bilingual menu of artisan gluten-free pizzas, ingredients, allergens, optional sauces, and pickup or delivery ordering details in Jeddah.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
